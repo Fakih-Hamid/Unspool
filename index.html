@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Unspool — OSINT training simulator</title>
+  <meta name="claude:search" content="OSINT training simulator: run investigations on fictional targets with simulated versions of real tools (Sherlock, Holehe, Epieos, ExifTool, Wayback Machine, Overpass Turbo, SunCalc). Investigator's-desk look: cork board, red thread, manila folders, an investigation graph, a pivot journal and a scored debrief. Feels like a CTF or a detective game, with a methodology page and a tool catalogue." />
+  <meta name="description" content="Learn the OSINT methodology and the tools ethical investigators use, on 100% fictional targets." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,600..900&family=Caveat:wght@400;700&family=IBM+Plex+Mono:wght@400;500;600;700&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/main.css" />
+  <link rel="icon" type="image/svg+xml" href="img/mark.svg" />
+  <link rel="apple-touch-icon" href="img/mark.svg" />
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#missions">
+      <img class="brand-mark" src="img/mark.svg" alt="" width="34" height="34">
+      <span class="brand-name">unspool</span>
+      <span class="brand-sub">OSINT investigation school</span>
+    </a>
+    <nav class="nav">
+      <a href="#missions" data-nav="home">Missions</a>
+      <a href="#method" data-nav="method">Method</a>
+      <a href="#toolbox" data-nav="toolbox">Toolbox</a>
+      <a href="#audit" data-nav="audit">Self-audit</a>
+    </nav>
+  </header>
+
+  <main id="app" class="app"></main>
+
+  <footer class="site-foot">
+    <p><b>For educational purposes only.</b> Every scenario, person and organisation in Unspool is fictional. Use OSINT techniques lawfully and with consent, never to harass, stalk or dox anyone.</p>
+    <p><a href="https://github.com/Fakih-Hamid/Unspool">Source on GitHub</a> · <a href="https://github.com/Fakih-Hamid/Unspool/blob/main/LICENSE">MIT License</a> · © 2026 Fakih Hamid</p>
+  </footer>
+
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <div id="modal-root"></div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>

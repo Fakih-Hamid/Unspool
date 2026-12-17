@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Unspool">
+  <title>Unspool: a spool stamp on cork</title>
+  <rect x="2" y="2" width="60" height="60" rx="12" fill="#b8864f"/>
+  <rect x="17" y="12" width="22" height="6" rx="2.5" fill="#fffef9"/>
+  <rect x="17" y="46" width="22" height="6" rx="2.5" fill="#fffef9"/>
+  <rect x="20" y="18" width="16" height="28" fill="#d0242f"/>
+  <path d="M20 23h16M20 28h16M20 33h16M20 38h16M20 43h16" stroke="#a81b24" stroke-width="1.4"/>
+  <path d="M36 32 C48 32 44 48 52 47" stroke="#d0242f" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+  <circle cx="52" cy="46" r="4.5" fill="#d0242f" stroke="#7d1017"/>
+</svg>
